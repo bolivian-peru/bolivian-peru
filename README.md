@@ -7,11 +7,11 @@ master ai-agent controller. agents write the code, in whatever stack the job nee
 <br>
 
 - [**os-moda**](https://github.com/bolivian-peru/os-moda): an os for ai agents on nixos. talk to your server, every change rolls back
+- [**bolivian-peru-ai-skills**](https://github.com/bolivian-peru/bolivian-peru-ai-skills): 6 open skills for claude code and other agents: sales ops, outreach, fraud, system maps
 - [**proxies-sx-mcp-server**](https://github.com/bolivian-peru/proxies-sx-mcp-server): MCP tools to check stock, manage and rotate [proxies.sx](https://proxies.sx) proxies
 - [**proxy-reseller-kit**](https://github.com/bolivian-peru/proxy-reseller-kit): a branded proxy business in an afternoon
 - [**marketplace-service-template**](https://github.com/bolivian-peru/marketplace-service-template): sell an api to agents for usdc
 - [**android-peer-sdk**](https://github.com/bolivian-peru/android-peer-sdk): share a phone's spare bandwidth, earn usdc
-- [**x402-sdk**](https://github.com/bolivian-peru/x402-sdk): retired, use the official [x402](https://github.com/x402-foundation/x402)
 - [**baozi-mcp**](https://github.com/bolivian-peru/baozi-mcp): 68 tools for [baozi.bet](https://baozi.bet) prediction markets
 
 </details>
